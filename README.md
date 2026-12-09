@@ -86,8 +86,6 @@ All models give extra weight to the rare "increase" class.
 
 The model with the best validation AP was chosen. Its decision cutoff (the score needed to flag a tract) was set by the best validation F1. It was then retrained on training + validation data and tested once on the test counties.
 
-![](images/matrix.png)
-
 ## 4. Results
 
 ### 4.1 What we found in the data
@@ -180,6 +178,9 @@ Earlier Census characteristics carry a **real but modest** signal about where ne
 - **COVID-19:** the 2018–2022 period includes the pandemic, which increased margins of error.
 - **One split:** results come from one validation split and one test split. Nearby counties can share trends, so scores may be slightly optimistic.
 - **Scores are not probabilities:** they rank tracts by risk but are not calibrated.
+
+  
+![](images/matrix.png)
 
 **Next steps:** count only statistically significant increases, test on whole held-out states, bring back tracts with changed boundaries, calibrate the scores, and re-test on newer ACS data.
 
