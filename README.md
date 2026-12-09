@@ -11,11 +11,17 @@ This project asks whether a census tract's 2012–2016 social, economic, housing
 
 
 Data source : U.S. Census Bureau, American Community Survey (ACS) 5-year estimates
+
 Unit of analysis : Census tract (about 4,000 residents) 
+
 Observations : 31,235 tracts with identical boundaries in both periods 
+
 Features   : 441 variables from ACS Data Profiles DP02–DP05 (2012–2016) 
+
 Target : 1 if the poverty rate rose by 3+ percentage points (18.8% of tracts), else 0 
-Primary metric : Average precision (AP) 
+
+Primary metric : Average precision
+
 Final model | Soft-voting ensemble of XGBoost and logistic regression with a spline on starting poverty 
 
 
