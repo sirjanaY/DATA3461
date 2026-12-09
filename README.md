@@ -32,11 +32,9 @@ Final model | Soft-voting ensemble of XGBoost and logistic regression with a spl
 ```
 DATA3461-Poverty-Early-Warning/
 ├── README.md
-├── requirements.txt
 ├── notebooks/
-│   ├── 01_merge_acs_and_build_target.ipynb   Raw Census files to merged features and target
-│   ├── 02_data_cleaning.ipynb                Data inspection and cleaning
-│   └── 03_modeling_final.ipynb               Modeling, model selection, final evaluation, demo
+│   ├──DATA3461_Codebook.ipynb
+
 ├── data/
 │   ├── README.md                             Raw data download instructions
 │   ├── ACS_2016_2022_Poverty_Target.xlsx     Target table (output of notebook 01)
