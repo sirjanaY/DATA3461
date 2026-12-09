@@ -119,6 +119,9 @@ Notebook 01 is designed for Google Colab and reads its inputs from `/content`. N
    - XGBoost
    - logistic regression with a spline on starting poverty
    - an ensemble of XGBoost and the spline logistic regression
+     
+![](images/matrix.png)
+
 7. **Model selection:** the model with the highest validation AP was selected; the decision threshold was set by the best validation F1. The selected model was refit on training and validation data and evaluated on the test set once.
 
 ## 6. Results
